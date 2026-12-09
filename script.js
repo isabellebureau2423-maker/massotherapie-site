@@ -78,8 +78,8 @@ if (scrollTopBtn) {
 
   const JOURS = ['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'];
   const MOIS  = ['janvier','f\u00e9vrier','mars','avril','mai','juin','juillet','ao\u00fbt','septembre','octobre','novembre','d\u00e9cembre'];
-  const SLOTS_JEUDI   = ['9h00','10h30','12h00','13h30'];
-  const SLOTS_DIMANCHE = ['9h00','10h30','12h00','13h30','14h30'];
+  const SLOTS_JEUDI   = ['8h00','9h30','11h00','12h30'];
+  const SLOTS_DIMANCHE = ['8h00','9h30','11h00','12h30'];
 
   // R\u00e9f\u00e9rence : dimanche 22 juin 2026 = 1er dimanche disponible
   const REF_DIM = new Date(2026, 5, 22);
