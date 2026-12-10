@@ -92,10 +92,8 @@ exports.handler = async (event) => {
     return { statusCode: 500, headers: CORS_HEADERS, body: JSON.stringify({ error: 'Erreur lors de la récupération du calendrier' }) };
   }
 
-  const dow = new Date(date + 'T12:00:00Z').getDay();
-  const isWeekend = dow === 0 || dow === 6;
   const startHour = 8;
-  const endHour   = isWeekend ? 16 : 17;
+  const endHour   = 14;
 
   const cutoffUTC = torontoToUTC(date, `${String(endHour).padStart(2,'0')}:00`);
 
