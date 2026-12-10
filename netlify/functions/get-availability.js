@@ -94,7 +94,7 @@ exports.handler = async (event) => {
 
   const dow = new Date(date + 'T12:00:00Z').getDay();
   const isWeekend = dow === 0 || dow === 6;
-  const startHour = isWeekend ? 9 : 8;
+  const startHour = 8;
   const endHour   = isWeekend ? 16 : 17;
 
   const cutoffUTC = torontoToUTC(date, `${String(endHour).padStart(2,'0')}:00`);
